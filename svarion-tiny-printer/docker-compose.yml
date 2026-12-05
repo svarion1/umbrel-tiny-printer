@@ -7,7 +7,7 @@ services:
       PROXY_AUTH_WHITELIST: "/api/*,/healthz"
 
   server:
-    image: docker.io/svarion0/tiny-printer:0.9.7@sha256:08691ef7cec20d83e4cc4071aa44ef6e90b6db16e0e852ce62c00371297da358
+    image: docker.io/svarion0/tiny-printer:0.9.8@sha256:0806d913071d9fc24c9dc224b0e3468db62a347229c06036de1658531e74518a
     restart: on-failure
     volumes:
       - ${APP_DATA_DIR}/data:/data
